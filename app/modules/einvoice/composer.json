@@ -1,0 +1,13 @@
+{
+    "name": "dobedacrm/e-invoice",
+    "type": "library",
+    "require": {
+        "mustache/mustache": "^2.14"
+    },
+    "autoload": {
+        "psr-4": {
+            "dobedacrm\\EInvoice\\": "src/"
+        }
+    },
+    "minimum-stability": "stable"
+}

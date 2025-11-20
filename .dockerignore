@@ -1,0 +1,44 @@
+# Git
+.git
+.gitignore
+.gitattributes
+
+# Docker
+Dockerfile
+docker-compose.yml
+.dockerignore
+
+# Node modules
+node_modules
+npm-debug.log
+
+# Documentation
+README.md
+*.md
+
+# IDE
+.vscode
+.idea
+*.sublime*
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Application cache and logs
+app/application/cache/*
+!app/application/cache/index.html
+app/application/logs/*
+!app/application/logs/index.html
+app/temp/*
+!app/temp/index.html
+
+# Environment
+.env
+.env.local
+.env.*.local
+
+# Build files
+app/assets/builds/*
+app/resources/css/*
+app/resources/js/*

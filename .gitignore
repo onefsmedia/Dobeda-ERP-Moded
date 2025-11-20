@@ -1,0 +1,56 @@
+# Application
+app/application/config/app-config.php
+app/application/logs/*
+app/application/cache/*
+!app/application/cache/index.html
+!app/application/logs/index.html
+
+# Uploads and temporary files
+uploads/*
+!uploads/index.html
+temp/*
+!temp/index.html
+media/*
+!media/index.html
+
+# Docker
+.env
+docker-compose.override.yml
+
+# Node modules and build files
+node_modules/
+app/assets/builds/*
+*.log
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# Sensitive
+*.key
+*.pem
+*.p12
+app/application/vendor/composer/installed.json
+
+# Backups
+*.sql
+*.backup
+*.bak
+modules/backup/backups/*
+
+# Windows executables
+*.exe
+crm-win/
+
+# Scripts (optional - remove if you want to include them)
+fix-docker-permissions.ps1
+restart-and-fix-docker.ps1
+rebrand.ps1
